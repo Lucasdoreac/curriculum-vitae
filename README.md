@@ -4,7 +4,7 @@
 ---
 
 ## 📧 **Contato**
-- **Email:** lucasdorea.c@outlook.com
+- **Email:** devhk0@gmail.com
 - **LinkedIn:** [lucas-dórea-cardoso-771833112](https://linkedin.com/in/lucas-dórea-cardoso-771833112)
 - **GitHub:** [Lucasdoreac](https://github.com/Lucasdoreac)
 - **Portfólio:** [lucasdoreac.github.io](https://lucasdoreac.github.io)
@@ -158,7 +158,7 @@ Procurando alguém que:
 - **Expõe práticas ruins** e constrói alternativas melhores
 - **Automatiza processos** para economizar tempo humano
 
-**Entre em contato:** lucasdorea.c@outlook.com
+**Entre em contato:** devhk0@gmail.com
 
 ---
 
