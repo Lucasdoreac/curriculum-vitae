@@ -5,7 +5,7 @@
 ## Contato
 - Localização: Brasília/DF
 - Telefone: (61) 99358-0909
-- E-mail: lucasdorea.c@outlook.com
+- E-mail: devhk0@gmail.com
 - LinkedIn: [lucas-dórea-cardoso-771833112](https://linkedin.com/in/lucas-dórea-cardoso-771833112)
 - GitHub: [Lucasdoreac](https://github.com/Lucasdoreac)
 
